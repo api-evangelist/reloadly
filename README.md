@@ -74,13 +74,13 @@ Everything profiled for Reloadly is published on APIs.io rather than in this rep
 
 ### APIs (8)
 
-- [Reloadly Authentication API](https://apis.io/apis/reloadly/reloadly-authentication-api/) — Obtain OAuth 2.0 access tokens for API authorization.
-- [Reloadly Balance API](https://apis.io/apis/reloadly/reloadly-balance-api/) — Check your Reloadly account balance.
 - [Reloadly Discounts API](https://apis.io/apis/reloadly/reloadly-discounts-api/) — Retrieve discount rates available on gift card products.
 - [Reloadly Operators API](https://apis.io/apis/reloadly/reloadly-operators-api/) — Browse mobile network operators and their coverage.
 - [Reloadly Orders API](https://apis.io/apis/reloadly/reloadly-orders-api/) — Place and manage gift card orders.
 - [Reloadly Products API](https://apis.io/apis/reloadly/reloadly-products-api/) — Browse and search the gift card product catalog.
 - [Reloadly Top-Ups API](https://apis.io/apis/reloadly/reloadly-top-ups-api/) — Send airtime top-ups to mobile phones worldwide.
+- [Reloadly Authentication API](https://apis.io/apis/reloadly/reloadly-authentication-api/) — Obtain OAuth 2.0 access tokens for API authorization.
+- [Reloadly Balance API](https://apis.io/apis/reloadly/reloadly-balance-api/) — Check your Reloadly account balance.
 - [Reloadly Transactions API](https://apis.io/apis/reloadly/reloadly-transactions-api/) — List and retrieve top-up transaction history.
 
 ### Published properties
@@ -93,12 +93,25 @@ Which operations an agent can call, which act, and which need a human in the loo
 
 - [Reloadly Agentic Access](https://apis.io/agentic-access/reloadly/reloadly-agentic-access/)
 
-#### JSON Schema (2)
+#### JSON Schema (15)
 
 The data models the API reads and writes.
 
+- [Balance](https://apis.io/schemas/reloadly/reloadly-balance/)
+- [Discount](https://apis.io/schemas/reloadly/reloadly-discount/)
+- [DiscountsPage](https://apis.io/schemas/reloadly/reloadly-discounts-page/)
+- [Operator](https://apis.io/schemas/reloadly/reloadly-operator/)
+- [OperatorsPage](https://apis.io/schemas/reloadly/reloadly-operators-page/)
 - [Reloadly Gift Card Order](https://apis.io/schemas/reloadly/reloadly-order/)
+- [OrderRequest](https://apis.io/schemas/reloadly/reloadly-order-request/)
 - [Reloadly Gift Card Product](https://apis.io/schemas/reloadly/reloadly-product/)
+- [ProductsPage](https://apis.io/schemas/reloadly/reloadly-products-page/)
+- [TokenRequest](https://apis.io/schemas/reloadly/reloadly-token-request/)
+- [TokenResponse](https://apis.io/schemas/reloadly/reloadly-token-response/)
+- [TopUpRequest](https://apis.io/schemas/reloadly/reloadly-top-up-request/)
+- [TopUpTransaction](https://apis.io/schemas/reloadly/reloadly-top-up-transaction/)
+- [TransactionsPage](https://apis.io/schemas/reloadly/reloadly-transactions-page/)
+- [TransactionsPage_2](https://apis.io/schemas/reloadly/reloadly-transactions-page-2/)
 
 #### JSON Structure (1)
 
@@ -182,22 +195,24 @@ Links to the company's own pages. This repository publishes no copy of their spe
 - [Pricing](https://www.reloadly.com/pricing)
 - [Support](https://support.reloadly.com)
 - [Blog](https://www.reloadly.com/blog/feed/)
+- [Privacy policy](https://www.reloadly.com/privacy-policy)
 - [GitHub](https://github.com/reloadly)
+- [Status](https://status.reloadly.com/)
 
 ## API Evangelist rating
 
-**Kin Score 30.4** — thin · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 32.6** — thin · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 73.2 |
-| Contract quality | 60.1 |
+| Contract quality | 68.1 |
 | Contract governance | 9.8 |
-| Operational transparency | 10.5 |
+| Operational transparency | 11.9 |
 | Developer ergonomics | 13.1 |
-| Access clarity | 21.1 |
+| Access clarity | 25.5 |
 
-**Agent readiness 17.9** — agent-aware
+**Agent readiness 29.6** — agent-ready
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -207,8 +222,8 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | MCP Server | — |
 | Auth Clarity | bearer (partial credit) |
 | Idempotency | — |
-| Error Semantics | — |
-| OpenAPI Examples | — |
+| Error Semantics | verified |
+| OpenAPI Examples | partial |
 | Rate Limit Signal | derived (partial credit) |
 | Event Surface Described | — |
 | Agent Skills | — |
@@ -220,8 +235,15 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | paginated |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 15.2** — Payments
+**Regulatory alignment 9.8** — Payments
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/reloadly/](https://apis.io/providers/reloadly/).
 
