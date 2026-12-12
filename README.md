@@ -192,6 +192,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 - [Website](https://www.reloadly.com)
 - [Documentation](https://docs.reloadly.com)
+- [Getting started](https://developers.reloadly.com/developer-tools/get-started/products-quickstart)
 - [Pricing](https://www.reloadly.com/pricing)
 - [Support](https://support.reloadly.com)
 - [Blog](https://www.reloadly.com/blog/feed/)
